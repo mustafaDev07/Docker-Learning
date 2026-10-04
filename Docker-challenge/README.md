@@ -7,9 +7,6 @@
 
 A small Flask web app that counts page visits using Redis, containerised and orchestrated with Docker Compose. This project completes the **CoderCo Containers Challenge** and its full bonus section: persistent storage, environment-based configuration, and horizontal scaling behind an Nginx load balancer.
 
-<img width="1021" height="697" alt="image" src="https://github.com/user-attachments/assets/1179dafa-baaf-4ee1-9f94-c952f21990d4" />
-
-
 ---
 
 ## Table of Contents
@@ -33,19 +30,8 @@ A small Flask web app that counts page visits using Redis, containerised and orc
 ## Architecture
 
 ```
-Browser
-   |
-   v
-Nginx            (only public service, host port 5002)
-   |
-   v
-Flask replicas   (web x3, internal port 5000)
-   |
-   v
-Redis            (shared visit counter)
-   |
-   v
-Named volume     (redis-data)
+<img width="1021" height="697" alt="image" src="https://github.com/user-attachments/assets/1179dafa-baaf-4ee1-9f94-c952f21990d4" />
+
 ```
 
 - **Nginx** is the only service published to the host.
