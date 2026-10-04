@@ -29,10 +29,8 @@ A small Flask web app that counts page visits using Redis, containerised and orc
 
 ## Architecture
 
-```
-<img width="1021" height="697" alt="image" src="https://github.com/user-attachments/assets/1179dafa-baaf-4ee1-9f94-c952f21990d4" />
+<img width="1021" height="697" alt="image" src="https://github.com/user-attachments/assets/bd46a14f-b73e-4dd3-9066-ae1a5cb3a0ac" />
 
-```
 
 - **Nginx** is the only service published to the host.
 - **Flask replicas** are stateless. They keep nothing in memory, so any replica can serve any request.
