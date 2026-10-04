@@ -72,22 +72,21 @@ Named volume     (redis-data)
 
 ```
 Docker-challenge/
-├── app.py                 # Flask application
-├── Dockerfile             # Builds the Flask (web) image
-├── requirements.txt       # Python dependencies
-├── docker-compose.yml     # Orchestrates web, nginx and redis
-├── nginx.conf             # Nginx reverse proxy / load balancer config
-├── .env.example           # Template for environment variables (committed)
-├── .env                   # Local values (excluded from Git)
-├── .dockerignore          # Keeps junk out of the image
+├── app.py
+├── Dockerfile
+├── requirements.txt
+├── docker-compose.yml
+├── nginx.conf
+├── .env
+├── .dockerignore
 ├── .gitignore
+├── README.md
 ├── templates/
-│   ├── index.html         # Home page
-│   └── count.html         # Visit counter page
+│   ├── index.html
+│   └── count.html
 ├── static/
-│   └── style.css          # Styling
-├── screenshots/           # Images used in this README
-└── README.md
+│   └── style.css
+└── screenshots/
 ```
 
 > ⭐ **ADD IMAGE:** VS Code file explorer showing this folder structure → `screenshots/02-project-structure.png`
