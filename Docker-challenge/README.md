@@ -7,7 +7,8 @@
 
 A small Flask web app that counts page visits using Redis, containerised and orchestrated with Docker Compose. This project completes the **CoderCo Containers Challenge** and its full bonus section: persistent storage, environment-based configuration, and horizontal scaling behind an Nginx load balancer.
 
-https://github.com/mustafaDev07/Docker-Learning/blob/main/Docker-challenge/screenshots/download.png
+<img width="1021" height="697" alt="image" src="https://github.com/user-attachments/assets/1179dafa-baaf-4ee1-9f94-c952f21990d4" />
+
 
 ---
 
