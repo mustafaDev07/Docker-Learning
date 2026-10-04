@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoderCo Containers Challenge</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card">
+    <h1>Welcome to the CoderCo Containers Challenge!</h1>
+    <p>A Flask app and a Redis database, running in separate containers.</p>
+    <a class="button" href="{{ url_for('count') }}">View visit count</a>
+  </main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit count</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card">
+    <h1>Visit count</h1>
+    <p class="number">{{ visits }}</p>
+    <p>This page has been visited {{ visits }} time{{ '' if visits == 1 else 's' }}. Refresh to increase it.</p>
+    <a class="button" href="{{ url_for('home') }}">Back home</a>
+  </main>
+</body>
+</html>
