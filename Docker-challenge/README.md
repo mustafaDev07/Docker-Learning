@@ -89,9 +89,6 @@ Docker-challenge/
 └── screenshots/
 ```
 
-> ⭐ **ADD IMAGE:** VS Code file explorer showing this folder structure → `screenshots/02-project-structure.png`
-
----
 
 ## The Challenge
 
